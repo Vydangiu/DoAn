@@ -63,7 +63,6 @@ git clone https://github.com/Vydangiu/DoAn.git
 cd DoAn
 ```
 
-Người cài đặt cần được cấp quyền truy cập nếu repository được thiết lập ở chế độ riêng tư.
 
 Sau đó, mở thư mục dự án bằng Visual Studio Code.
 
