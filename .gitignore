@@ -10,6 +10,7 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+notebooks/
 
 # macOS
 .DS_Store
@@ -22,5 +23,25 @@ build/
 dist/
 *.egg-info/
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
+**/secrets.toml
+
+# Database and backup
+/datn
+/datn(1)
+*.sql
+*.backup
+*.dump
+*.zip
+
+# Experimental outputs
+outputs/
+
+# Training scripts
+/*.py
+
+# Machine learning models
+/models/*.pkl
+!/models/best_model.pkl
