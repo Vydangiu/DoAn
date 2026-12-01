@@ -9,8 +9,10 @@ __pycache__/
 *$py.class
 
 # Jupyter
+# Jupyter
 .ipynb_checkpoints/
-notebooks/
+notebooks/*
+!notebooks/Superstore.ipynb
 
 # macOS
 .DS_Store
